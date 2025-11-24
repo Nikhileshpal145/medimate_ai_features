@@ -1,0 +1,12 @@
+streamlit
+scikit-learn
+pandas
+numpy
+pytesseract
+requests
+fpdf2
+Pillow
+tensorflow
+opencv-python
+PyMuPDF
+nltk
